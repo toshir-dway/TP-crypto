@@ -1,5 +1,6 @@
 import flask
 import pandas as pd
+import time
 
 app = flask.Flask(__name__)
 
@@ -10,9 +11,11 @@ def dummy_validate_password():
     list_pswd = list(password)
     list_user = list(user_input)
     for i in range(0, len(list_pswd)):
-        if list_pswd[i] != list_user[i]:
+        time.sleep(0.01)
+        if list_pswd[i] == list_user[i]:
+            continue
+        else:
             return "False"
     return "True"
-
 if __name__ == '__main__':
     app.run(debug=True)
