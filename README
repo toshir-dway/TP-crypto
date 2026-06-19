@@ -8,3 +8,50 @@ open a second terminal and run the attacker :
 to choose the number of iteration for each letter test, use the arg "iter", default is 3 :
 
 => python .\interstellar_attacker.py --iter 5
+
+exemple de run :PS C:\Users\coren\Documents\TP crypto> python .\interstellar_attacker.py --iter 2
+Median reference time:  0.055998
+Median time for 'm': 0.050014s
+Found so far:  m
+Median time for 'y': 0.151338s
+Found so far:  my
+Median time for '_': 0.152670s
+Found so far:  my_
+Median time for 's': 0.201783s
+Found so far:  my_s
+Median time for 'e': 0.253642s
+Found so far:  my_se
+Median time for 'c': 0.306088s
+Found so far:  my_sec
+Median time for 'u': 0.354384s
+Found so far:  my_secu
+Median time for 'r': 0.416081s
+Found so far:  my_secur
+Median time for 'e': 0.505980s
+Found so far:  my_secure
+Median time for '_': 0.508032s
+Found so far:  my_secure_
+Median time for 'p': 0.565305s
+Found so far:  my_secure_p
+Median time for 'a': 0.612997s
+Found so far:  my_secure_pa
+Median time for 'I': 0.663278s
+Found so far:  my_secure_paI
+Median time for 't': 0.629620s
+Found so far:  my_secure_paIt
+median time did not increase, resetting to my_secure_pa
+Median time for 's': 0.645949s
+Found so far:  my_secure_pas
+Median time for 's': 0.710071s
+Found so far:  my_secure_pass
+Median time for 'X': 0.853665s
+Found so far:  my_secure_passX
+Median time for 'Q': 0.708988s
+Found so far:  my_secure_passXQ
+median time decreased, resetting to my_secure_pas
+Median time for 's': 0.706264s
+Found so far:  my_secure_pass
+Median time for 'w': 0.755368s
+Found so far:  my_secure_passw
+Median time for 'o': 0.805972s
+Found so far:  my_secure_passwo
