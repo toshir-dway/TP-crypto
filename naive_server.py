@@ -11,7 +11,7 @@ def dummy_validate_password():
     list_pswd = list(password)
     list_user = list(user_input)
     for i in range(0, len(list_pswd) - 1):
-        time.sleep(0.01)
+        time.sleep(0.05)
         if list_pswd[i] == list_user[i]:
             continue
         else:

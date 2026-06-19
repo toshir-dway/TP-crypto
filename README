@@ -1,0 +1,10 @@
+starts the server:
+=> python .\naive_server.py
+
+open a second terminal and run the attacker :
+
+=> python .\interstellar_attacker.py
+
+to choose the number of iteration for each letter test, use the arg "iter", default is 3 :
+
+=> python .\interstellar_attacker.py --iter 5
